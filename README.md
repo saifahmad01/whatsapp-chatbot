@@ -1,18 +1,17 @@
----
 
 ## 📡 API Reference
 
-### `POST /webhook`
+### POST /webhook
 
 Receives an incoming message and returns an automated reply.
 
-**Request Body:**
+### Request Body
+
 ```json
 {
   "sender": "user123",
   "message": "hi"
 }
-```
 
 **Response Body:**
 ```json
