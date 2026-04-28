@@ -1,0 +1,9 @@
+.git
+.gitignore
+target/
+*.md
+.mvn/
+!.mvn/wrapper/
+*.iml
+.idea/
+*.log
